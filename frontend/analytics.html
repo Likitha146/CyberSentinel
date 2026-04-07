@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cyber Sentinel | Analytics</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-body">
+
+<div class="dashboard-container">
+
+  <div class="dashboard-header">
+    <h2>📊 Security Analytics</h2>
+    <button class="logout-btn" onclick="goBack()">Back to Alerts</button>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <p>Total Alerts</p>
+      <h1 id="total">0</h1>
+    </div>
+    <div class="stat-card high">
+      <p>High</p>
+      <h1 id="high">0</h1>
+    </div>
+    <div class="stat-card medium">
+      <p>Medium</p>
+      <h1 id="medium">0</h1>
+    </div>
+    <div class="stat-card low">
+      <p>Low</p>
+      <h1 id="low">0</h1>
+    </div>
+  </div>
+
+  <div class="chart-grid">
+    <div class="chart-box">
+      <canvas id="severityChart"></canvas>
+    </div>
+    <div class="chart-box">
+      <canvas id="trendChart"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<script>loadAnalytics();</script>
+</body>
+</html>

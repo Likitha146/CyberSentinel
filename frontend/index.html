@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cyber Sentinel | Alerts Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="dashboard-container">
+
+  <div class="dashboard-header">
+    <h2>🛡️ Alerts Dashboard</h2>
+
+    <div>
+      <button class="analytics-btn" onclick="goAnalytics()">
+        Go to Analytics Dashboard
+      </button>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <button class="run-btn" onclick="runDetection()">Run Detection</button>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Risk</th>
+          <th>Severity</th>
+        </tr>
+      </thead>
+      <tbody id="alertTable"></tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
